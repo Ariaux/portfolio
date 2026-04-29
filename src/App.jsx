@@ -27,7 +27,7 @@ export default function App() {
             <a href="https://github.com/Ariaux" className="inline-flex items-center gap-2 rounded-lg bg-white/10 px-5 py-2.5 text-sm font-medium text-white hover:bg-white/20 transition-colors">
               GitHub
             </a>
-            <a href="#" className="inline-flex items-center gap-2 rounded-lg bg-white/10 px-5 py-2.5 text-sm font-medium text-white hover:bg-white/20 transition-colors">
+            <a href="https://linkedin.com/in/yilun-li-0b4b02361" className="inline-flex items-center gap-2 rounded-lg bg-white/10 px-5 py-2.5 text-sm font-medium text-white hover:bg-white/20 transition-colors">
               LinkedIn
             </a>
           </div>
@@ -128,6 +128,12 @@ export default function App() {
             <span className="font-medium text-slate-700">GitHub:</span>{" "}
             <a href="https://github.com/Ariaux" className="text-emerald-600 hover:underline">
               github.com/Ariaux
+            </a>
+          </p>
+          <p>
+            <span className="font-medium text-slate-700">LinkedIn:</span>{" "}
+            <a href="https://linkedin.com/in/yilun-li-0b4b02361" className="text-emerald-600 hover:underline">
+              linkedin.com/in/yilun-li-0b4b02361
             </a>
           </p>
           <p>
